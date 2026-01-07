@@ -1,0 +1,9 @@
+{
+  "name": "takahashi-deck",
+  "private": true,
+  "dependencies": {
+    "pdf-merger-js": "^5.0.0",
+    "process": "^0.11.10",
+    "puppeteer": "^21.11.0"
+  }
+}
